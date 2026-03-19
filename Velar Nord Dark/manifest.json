@@ -1,0 +1,8 @@
+{
+  "name": "Velar Nord Dark",
+  "version": "0.2.0",
+  "minAppVersion": "0.16.0",
+  "author": "insanum",
+  "authorUrl": "https://insanum.com",
+  "description": "Velar Nord Dark with darker Nord-hue greys, #8fbcbb frost-blue accents, darker JetBrains Mono grey code blocks, and edit/view heading weights forced to match reading mode with bold text in the same Nord blue."
+}

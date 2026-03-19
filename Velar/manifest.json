@@ -1,0 +1,9 @@
+{
+  "name": "Velar",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "author": "OpenAI",
+  "authorUrl": "https://openai.com",
+  "description": "A teal-forward Obsidian theme blending Things-inspired softness, Solarized Dark heading colors, and Obsidianite-style dividers with gradient headings.",
+  "isDesktopOnly": false
+}
